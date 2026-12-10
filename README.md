@@ -1,8 +1,8 @@
 ### Hi, I'm Phuc 👋
 
-Business Administration student at Foreign Trade University (Ho Chi Minh City campus), interested in finance, macroeconomics and the Vietnamese stock market. I like building small things that actually run: my personal website is a hand-built Flask app served from a Mac Mini at home.
+Business Administration student at Foreign Trade University (Ho Chi Minh Branch), interested in finance, macroeconomics and the Vietnamese stock market. I like building small things that actually run: my personal website is a hand-built Flask app served from a Mac Mini at home.
 
-*Mình là Hoàng Phúc, sinh viên Quản trị Kinh doanh, Trường Đại học Ngoại thương (Cơ sở II, TP. Hồ Chí Minh). Mình quan tâm tới tài chính, kinh tế vĩ mô, chứng khoán Việt Nam, và thích tự dựng những món nhỏ chạy thật trên một chiếc Mac Mini ở nhà.*
+*Mình là Hoàng Phúc, sinh viên Quản trị Kinh doanh, Trường Đại học Ngoại thương (Phân hiệu tại TP. Hồ Chí Minh). Mình quan tâm tới tài chính, kinh tế vĩ mô, chứng khoán Việt Nam, và thích tự dựng những món nhỏ chạy thật trên một chiếc Mac Mini ở nhà.*
 
 ---
 
